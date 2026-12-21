@@ -1,0 +1,7 @@
+Customer note (sample data only):
+Please email sarah.jones@example.co.uk or ring 07123 456789.
+Delivery address postcode: TN9 1AB.
+Refund to sort code 12-34-56, card 4242 4242 4242 4242.
+Patient NHS number: 943 476 5919 (a similar-looking reference, 943 476 5910, is not a real NHS number and stays).
+Order reference 1234 5678 9012 3456 should stay visible.
+Server log: request came from 192.168.1.45; the version string 999.168.1.45 is not an IP address and stays.
